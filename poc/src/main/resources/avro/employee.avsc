@@ -1,0 +1,12 @@
+{
+  "namespace": "com.springboot.schemaRegsitry.poc.dto",
+  "type": "record",
+  "name": "Employee",
+  "fields": [
+    {"name": "id", "type": "string"},
+    {"name": "firstName", "type": "string"},
+    {"name": "lastname", "type": "string"},
+    {"name": "emailId", "type": "string", "default": ""}
+
+  ]
+}
